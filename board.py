@@ -1,11 +1,12 @@
 """
 Draws a tic-tac-toe board.
+P = "X", "O", or " "
 Params:
 board:
 [
-[],
-[],
-[],
+[P, P, P],
+[P, P, P],
+[P, P, P]
 ]
 """
 def draw_board(board):
